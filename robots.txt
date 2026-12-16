@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rinsequote.app/sitemap.xml
